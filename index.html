@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deepak Naudiyal | Portfolio</title>
+  <link href="style.css" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- bootsrap link -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <script>
+    $(document).ready(function () {
+      function reveal() {
+        $('#social-icon').each(function () {
+          var top_of_element = $(this).offset().top;
+          var bottom_of_screen = $(window).scrollTop() + $(window).height();
+          if (bottom_of_screen > top_of_element) {
+            $(this).addClass('show');
+          }
+        });
+      }
+
+      $(window).on('scroll load', reveal);
+
+      // Initial call
+      reveal();
+    });
+  </script>
+
+
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container ">
+      <a class="navbar-brand fw-bold" href="#">Deepak Naudiyal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-light"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#Home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Hello, I'm Deepak Naudiyal I build responsive & mordern website</h1>
+    <a href="#contact" class="btn btn-primary btn-lg mt-3">Hire Me</a>
+    <a href="Deepak-Naudiyal  Resume .pdf" class="btn btn-outline-primary btn-lg mt-3">Download CV</a>
+
+
+  </section>
+  <hr>
+
+  <section class="about-section">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Left Side Image -->
+        <div class="col-md-4 mb-4">
+          <img src="WhatsApp Image 2024-06-16 at 19.48.22_6ad84d01.jpg" alt="Profile" class="profile-img" height="550px"
+            width="400px">
+        </div>
+
+        <!-- Right Side Content -->
+        <div id="about" class="col-md-8 about-text">
+          <h6 class="text-uppercase text-muted">My Introduction</h6>
+          <h2>About Me</h2>
+          <p>
+            I'm <strong>Deepak Naudiyal</strong>, a frontend developer from Uttrakhand. I enjoy building responsive and
+            user-friendly websites. Skilled in <strong>HTML, CSS, and JavaScript,Bootstrap</strong> with hands-on
+            project experience.
+            Created a IT solution site and personal portfolio. I'm passionate about clean UI and mobile-first design.
+            Looking to grow in a tech-driven team and learn more every day.
+          </p>
+
+          <blockquote>
+            “Design is intelligence made visible. Code brings it to life.”
+          </blockquote>
+
+          <p><strong>Name:</strong> Deepak Naudiyal</p>
+          <p><strong>Date of Birth:</strong> 18 june 2002</p>
+          <p><strong>Address:</strong> Pauri Garhwal, Uttrakhand, India</p>
+          <p><strong>Pin code:</strong> 246130</p>
+          <p><strong>Email:</strong> dnaudiyal74@gmail.com</p>
+          <p><strong>Phone:</strong> +91-9760825911</p>
+
+          <!-- Tags -->
+          <div class="mt-3">
+            <span class="tag">🎵 Music</span>
+            <span class="tag">✈️ Travel</span>
+            <span class="tag">🎬 Movie</span>
+            <span class="tag">⚽ Sports</span>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <hr>
+
+  <!-- Social Links Section -->
+  <section id="contact" class="py-4 text-center bg-light">
+    <h2 class="mb-4">Connect with Me</h2>
+    <div class="social-icons">
+
+      <!-- WhatsApp -->
+      <a href="https://wa.me/91 9760825911" target="_blank" class="social-icon whatsapp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://instagram.com/Deepak-Naudiyal" target="_blank" class="social-icon instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <!-- GitHub -->
+      <a href="https://github.com/yourusername" target="_blank" class="social-icon github">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://linkedin.com/in/deepak-naudiyal" target="_blank" class="social-icon linkedin">
+        <i class="fab fa-linkedin"></i>
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://facebook.com/yourusername" target="_blank" class="social-icon facebook">
+        <i class="fab fa-facebook"></i>
+      </a>
+
+    </div>
+  </section>
+
+
+  <hr>
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">My Skills</h2>
+      <div class="row text-center">
+
+        <!-- HTML -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"
+                class="skill-icon mb-3">
+              <h5 class="card-title">HTML5</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"
+                class="skill-icon mb-3">
+              <h5 class="card-title">CSS3</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bootstrap -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg"
+                alt="Bootstrap" class="skill-icon mb-3">
+              <h5 class="card-title">Bootstrap</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- JavaScript -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                alt="JavaScript" class="skill-icon mb-3">
+              <h5 class="card-title">JavaScript</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- React -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"
+                class="skill-icon mb-3">
+              <h5 class="card-title">React</h5>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <!-- MongoDB -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"
+                class="skill-icon mb-3">
+              <h5 class="card-title">MongoDB</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Git -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"
+                class="skill-icon mb-3">
+              <h5 class="card-title">Git</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- GitHub -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"
+                class="skill-icon mb-3">
+              <h5 class="card-title">GitHub</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- Node.js -->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body text-center">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"
+                class="skill-icon mb-3">
+              <h5 class="card-title">Node.js</h5>
+            </div>
+          </div>
+        </div>
+
+        <!-- SQL-->
+        <div class="col-6 col-md-3 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body text-center">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL"
+                class="skill-icon mb-3">
+              <h5 class="card-title">SQL</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== End Skills Section ===== -->
+
+  <hr>
+
+
+
+  <!-- Projects -->
+  <section id="projects" class="container py-5">
+    <h2 class="section-title">Projects</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card p-3">
+          <img src="lapfix solution.png" class="card-img-top rounded" alt="Project">
+          <div class="card-body">
+            <h5 class="card-title">e-commers webite</h5>
+            <p class="card-text">A website for clint showcasing skills <b>HTML, CSS , JS</b> and projects.</p>
+          </div>
+          <a href="https://lapfix-solution.vercel.app/" target="_blank" class="btn btn-primary">View Live Demo</a>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card p-3">
+          <img src="WhatsApp Image 2025-02-07 at 9.57.02 AM.jpeg" class="card-img-top rounded" alt="Project">
+          <div class="card-body">
+            <h5 class="card-title">E-Commerce Site</h5>
+            <p class="card-text">An online shopping platform with modern design.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card p-3">
+          <img src="WhatsApp Image 2025-02-07 at 9.57.02 AM.jpeg" class="card-img-top rounded" alt="Project">
+          <div class="card-body">
+            <h5 class="card-title">Blog Website</h5>
+            <p class="card-text">A responsive blog website with interactive UI.
+              fully funcational
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="container py-5">
+
+    <h2 class="section-title">Get in tuch</h2>
+    <form class="w-75 mx-auto">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+  </section>
+
+
+  <footer>
+    <h5>DEEPAK NAUDIYAL</h5>
+    <P></P>
+    <p>© 2025 Deepak Naudiyal | All Rights Reserved</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+
+  <!-- AOS & Bootstrap JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom jQuery -->
+  <script>
+    // Initialize AOS animations
+    AOS.init({ duration: 1000, });
+
+    // Navbar scroll animation
+    $(window).on("scroll", function () {
+      if ($(this).scrollTop() > 50) $(".navbar").addClass("scrolled");
+      else $(".navbar").removeClass("scrolled");
+    });
+
+    // Smooth scroll navigation
+    $('a.nav-link').on('click', function (event) {
+      if (this.hash !== '') {
+        event.preventDefault();
+        const hash = this.hash;
+        $('html, body').animate({ scrollTop: $(hash).offset().top - 70 }, 800);
+      }
+    });
+
+    // Form submission animation
+    $('#contactForm').on('submit', function (e) {
+      e.preventDefault();
+      const name = $('#name').val();
+      alert('Thank you, ' + name + '! Your message has been received.');
+      $(this).addClass('animate__animated animate__tada');
+      setTimeout(() => $(this).trigger('reset').removeClass('animate__tada'), 1000);
+    });
+  </script>
+</body>
+
+</html>
